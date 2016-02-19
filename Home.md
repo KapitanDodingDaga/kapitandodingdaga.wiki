@@ -2,6 +2,7 @@ Welcome to the kapitandodingdaga wiki!
 
 
 For project 16bit_binary_clock_explorer16, you will need the following items:
+
 1.) PIC24FJ128GA010 MCU PIM
 http://www.microchip.com/wwwproducts/en/PIC24FJ128GA010
 
